@@ -1,9 +1,9 @@
 {
-  "aggiornato": "2026-11-30T16:59:10.880Z",
+  "aggiornato": "2026-12-07T17:06:09.635Z",
   "punteggi": {
     "Google": {
       "punteggio": 4.6,
-      "totale": 1918
+      "totale": 1922
     },
     "TripAdvisor": {
       "punteggio": 4.4,
@@ -11,6 +11,14 @@
     }
   },
   "items": [
+    {
+      "fonte": "Google",
+      "autore": "cristina centurelli",
+      "stelle": 5,
+      "testo": "Abbiamo cenato ieri sera in questo ristorante: cibo selezionato, tutte le proposte sono a km zero con produzione degli ortaggi diretta. Siamo stati serviti da Gianluca, che è stato molto affabile e professionale. Capocollo superlativo, ribollita buonissima. Complimenti!",
+      "data": "2026-11-26T16:57:41.624591349Z",
+      "link": "https://www.google.com/maps/contrib/107892716865962237905/reviews"
+    },
     {
       "fonte": "TripAdvisor",
       "autore": "carlol903",
