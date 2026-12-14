@@ -87,7 +87,11 @@ async function dropboxAccountEmail(token) {
       headers: { 'Authorization': `Bearer ${token}` }
     });
     const data = await res.json();
-    return res.ok ? data.email : `(errore: ${JSON.stringify(data)})`;
+    if (res.ok) return data.email;
+    // Il token non ha il permesso account_info.read: è solo diagnostica e non serve a nulla,
+    // gli altri permessi (file) funzionano. Non è un errore.
+    if (data && data.error && data.error['.tag'] === 'missing_scope') return '(token valido; permesso account_info.read non concesso, non necessario)';
+    return `(errore: ${JSON.stringify(data)})`;
   } catch (err) {
     return `(errore: ${err.message})`;
   }
