@@ -1,9 +1,9 @@
 {
-  "aggiornato": "2026-12-14T22:47:03.883Z",
+  "aggiornato": "2026-12-21T13:04:25.300Z",
   "punteggi": {
     "Google": {
       "punteggio": 4.6,
-      "totale": 1927
+      "totale": 1928
     },
     "TripAdvisor": {
       "punteggio": 4.4,
@@ -11,6 +11,14 @@
     }
   },
   "items": [
+    {
+      "fonte": "Google",
+      "autore": "Alessandro Angelotti",
+      "stelle": 5,
+      "testo": "Ottimo pranzo menù fisso cibo deliziosamente ottimo servizio ineccepibile purtroppo per chi come me ha bisogno di un servizio veloce perché sempre di fretta non é compatibile",
+      "data": "2026-12-14T20:11:29.217770027Z",
+      "link": "https://www.google.com/maps/contrib/110753417585098905286/reviews"
+    },
     {
       "fonte": "Google",
       "autore": "cristina centurelli",
